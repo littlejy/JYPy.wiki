@@ -8,12 +8,8 @@ If you want to create a line break, end a line with two or more spaces, then hit
 
 ## header formats
 Markdown supports two header formats. 
-１．The wiki editor uses the “atx’-style headers. 
-２．Simply prefix your header text with the number of #characters to specify heading depth. 
-You may end your headers with any number of hashes.
-#Header 1):　# Header 1　　
-## Header 2(##Header 2)　　
-### Header 3(###Header 3) will be progressively smaller headers. 
+1.The wiki editor uses the “atx’-style headers. 
+2.Simply prefix your header text with the number of #characters to specify heading depth. For example: # Header 1, ## Header 2 and ### Header 3 will be progressively smaller headers. You may end your headers with any number of hashes.
 
 ## blockquotes
 Markdown creates blockquotes email-style by prefixing each line with the >. 
@@ -54,7 +50,7 @@ To create a reference link, use two sets of square brackets.
 
 ## emphasis
 Asterisks (*) and underscores (_) are treated as emphasis and are wrapped with an \<em> tag, which usually displays as italics in most browsers. Double asterisks (**) or double underscores (__) are treated as bold using the \<strong> tag. To create italic or bold text, simply wrap your words in single/double asterisks/underscores.  
-\*\*My\*\*  :  **My**
+\*\*My\*\*  :  **My**  
 \*My\ *     :  *My*
 
 ## code (backticks`)
